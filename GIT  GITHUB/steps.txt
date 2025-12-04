@@ -1,0 +1,7 @@
+1st step --> git add [file name] or .     -----> to save the files
+
+2nd step --> git commit -m ["any comment "] -----> final step 
+
+3rd step -->  git remote add origin [link of the git hub repo] ---> selecting the git hub repo to upload in GitHub
+
+4th step --> git push -u origin master ----> final step to upload the files in the repo directory
